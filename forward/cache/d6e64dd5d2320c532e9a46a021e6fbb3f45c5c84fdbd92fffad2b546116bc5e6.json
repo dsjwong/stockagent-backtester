@@ -1,0 +1,33 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "temperature": 0.0,
+ "seed": 0,
+ "prompt": "You are a portfolio manager deciding target weights for a long-only stock portfolio.\nRules: weights are fractions of total equity, each in [0, 1], the sum must be <= 1; whatever is not allocated stays in cash. No shorting, no leverage. Orders fill at the next open and cost about 0.15% per side, so do not churn without reason. Decide from the data below only.\nToday: Day 2239\nTickers: Stock 01, Stock 02, Stock 03, Stock 04, Stock 05, Stock 06, Stock 07, Stock 08, Stock 09, Stock 10, Stock 11, Stock 12, Stock 13, Stock 14, Stock 15\n\nRecent closes (last 10 bars daily, then every 5 bars, oldest first). Prices rebased to 100 at Day 2180; identities are hidden on purpose.\nday | Stock 01 | Stock 02 | Stock 03 | Stock 04 | Stock 05 | Stock 06 | Stock 07 | Stock 08 | Stock 09 | Stock 10 | Stock 11 | Stock 12 | Stock 13 | Stock 14 | Stock 15\nDay 2180 | 100.00 | 100.00 | 100.00 | 100.00 | 100.00 | 100.00 | 100.00 | 100.00 | 100.00 | 100.00 | 100.00 | 100.00 | 100.00 | 100.00 | 100.00\nDay 2185 | 91.68 | 97.17 | 98.08 | 97.43 | 104.10 | 103.23 | 103.52 | 97.63 | 101.81 | 99.79 | 94.88 | 96.76 | 101.45 | 101.71 | 101.14\nDay 2190 | 98.82 | 95.66 | 99.98 | 97.50 | 105.94 | 104.88 | 99.27 | 98.16 | 100.28 | 99.75 | 92.47 | 97.91 | 99.51 | 97.64 | 100.38\nDay 2195 | 99.46 | 95.72 | 95.22 | 100.95 | 105.76 | 101.27 | 101.91 | 93.85 | 101.48 | 101.77 | 88.50 | 98.81 | 99.58 | 98.93 | 101.91\nDay 2200 | 103.82 | 95.91 | 97.25 | 96.34 | 104.04 | 102.37 | 102.84 | 92.68 | 98.07 | 99.66 | 86.15 | 91.90 | 98.81 | 98.98 | 105.10\nDay 2205 | 98.36 | 95.90 | 100.39 | 99.82 | 106.56 | 104.21 | 107.95 | 93.68 | 105.54 | 104.62 | 87.08 | 95.82 | 102.56 | 103.07 | 108.29\nDay 2210 | 94.34 | 103.08 | 101.52 | 103.48 | 107.18 | 101.69 | 111.80 | 93.46 | 110.79 | 107.68 | 80.39 | 92.21 | 106.71 | 107.56 | 106.77\nDay 2215 | 93.87 | 104.05 | 96.36 | 104.71 | 107.48 | 93.60 | 115.72 | 93.61 | 112.27 | 109.93 | 80.60 | 96.76 | 105.89 | 111.22 | 106.58\nDay 2220 | 87.81 | 101.45 | 95.02 | 107.80 | 105.73 | 82.43 | 112.67 | 95.44 | 119.18 | 112.43 | 79.08 | 98.30 | 109.46 | 109.19 | 101.48\nDay 2225 | 77.65 | 100.74 | 103.26 | 102.74 | 109.60 | 85.14 | 103.30 | 95.86 | 117.29 | 115.70 | 80.65 | 102.50 | 109.69 | 101.05 | 109.10\nDay 2230 | 67.86 | 104.39 | 99.71 | 101.44 | 110.25 | 83.83 | 104.64 | 94.77 | 119.85 | 118.93 | 79.90 | 102.66 | 113.63 | 104.09 | 103.66\nDay 2231 | 67.56 | 98.73 | 99.76 | 100.07 | 109.98 | 82.79 | 104.85 | 92.46 | 119.02 | 118.04 | 78.88 | 101.26 | 112.84 | 103.61 | 101.31\nDay 2232 | 65.61 | 88.65 | 103.57 | 98.63 | 110.15 | 83.45 | 100.70 | 90.82 | 118.87 | 117.06 | 78.03 | 99.08 | 112.04 | 98.70 | 101.72\nDay 2233 | 63.44 | 83.73 | 99.56 | 96.80 | 109.14 | 80.56 | 99.66 | 89.73 | 117.64 | 115.38 | 77.49 | 97.06 | 109.76 | 98.99 | 99.72\nDay 2234 | 54.55 | 86.10 | 95.48 | 96.31 | 107.06 | 78.38 | 100.33 | 87.02 | 119.42 | 116.42 | 75.05 | 98.27 | 110.79 | 99.89 | 96.96\nDay 2235 | 71.73 | 85.15 | 98.79 | 96.31 | 109.10 | 83.35 | 98.39 | 88.74 | 120.94 | 116.58 | 76.80 | 98.12 | 109.52 | 98.84 | 98.56\nDay 2236 | 67.53 | 86.62 | 97.59 | 100.04 | 110.66 | 82.45 | 99.22 | 88.86 | 123.49 | 118.55 | 77.47 | 100.45 | 111.51 | 100.06 | 99.29\nDay 2237 | 64.88 | 87.71 | 94.55 | 100.04 | 111.13 | 80.69 | 99.13 | 88.76 | 123.15 | 119.08 | 77.44 | 99.53 | 111.47 | 101.13 | 98.04\nDay 2238 | 65.40 | 89.03 | 98.30 | 100.25 | 112.05 | 81.24 | 100.45 | 90.50 | 124.26 | 118.82 | 78.29 | 100.10 | 111.25 | 101.85 | 98.63\nDay 2239 | 66.30 | 89.97 | 100.09 | 100.49 | 110.64 | 87.21 | 101.27 | 90.32 | 121.36 | 118.89 | 77.60 | 98.45 | 109.59 | 101.63 | 97.50\n\nTrailing returns:\nticker | 1w | 1m | 3m | 6m\nStock 01 | +21.5% | -28.6% | -30.8% | -31.9%\nStock 02 | +4.5% | -13.6% | -8.2% | -6.0%\nStock 03 | +4.8% | +6.1% | -0.4% | -1.0%\nStock 04 | +4.3% | -4.5% | +0.5% | +13.5%\nStock 05 | +3.3% | +1.5% | +11.7% | +15.7%\nStock 06 | +11.3% | +4.0% | -13.0% | -21.5%\nStock 07 | +0.9% | -11.9% | +0.3% | +8.1%\nStock 08 | +3.8% | -6.2% | -9.0% | +9.2%\nStock 09 | +1.6% | +7.2% | +24.0% | +13.5%\nStock 10 | +2.1% | +7.7% | +20.0% | +24.2%\nStock 11 | +3.4% | -4.9% | -21.1% | -5.1%\nStock 12 | +0.2% | -1.5% | +1.9% | +21.2%\nStock 13 | -1.1% | +3.4% | +8.8% | +22.8%\nStock 14 | +1.7% | -8.4% | +2.8% | +14.1%\nStock 15 | +0.6% | -8.1% | -4.0% | +5.8%\n\nPortfolio:\nCurrent weights: Stock 05 25.1%, Stock 09 24.7%, Stock 10 25.0%, Stock 13 24.7%\nCash: 0.4% of equity\nEquity vs start: +2.6%\n\nRespond with ONLY a JSON object, no prose before or after, exactly of the form\n{\"weights\": {\"<ticker>\": <fraction>, ...}, \"rationale\": \"<= 40 words\"}\nusing only these tickers (Stock 01, Stock 02, Stock 03, Stock 04, Stock 05, Stock 06, Stock 07, Stock 08, Stock 09, Stock 10, Stock 11, Stock 12, Stock 13, Stock 14, Stock 15). Omitted tickers get weight 0. Example shape: {\"weights\": {\"Stock 01\": 0.0, \"Stock 02\": 0.0}, \"rationale\": \"...\"}",
+ "response": {
+  "text": "{\"weights\": {\"Stock 01\": 0.0, \"Stock 02\": 0.0, \"Stock 03\": 0.0, \"Stock 04\": 0.0, \"Stock 05\": 0.25, \"Stock 06\": 0.0, \"Stock 07\": 0.0, \"Stock 08\": 0.0, \"Stock 09\": 0.25, \"Stock 10\": 0.25, \"Stock 11\": 0.0, \"Stock 12\": 0.0, \"Stock 13\": 0.25, \"Stock 14\": 0.0, \"Stock 15\": 0.0}, \"rationale\": \"Maintain winning medium-term momentum names (05, 09, 10, 13) with strong 3m/6m profiles, avoiding high transaction costs from churn while steering clear of distressed laggards.\"}",
+  "usage": {
+   "prompt_tokens": 3402,
+   "completion_tokens": 226,
+   "thought_tokens": 0,
+   "finish_reason": "STOP"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 1.1521872410000071,
+  "provider": "gemini",
+  "cached": false
+ },
+ "usage": {
+  "prompt_tokens": 3402,
+  "completion_tokens": 226,
+  "thought_tokens": 0,
+  "finish_reason": "STOP"
+ },
+ "forward": {
+  "date": "2026-11-30",
+  "mode": "anon",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "key": "2067317a0dea748bb9be515ee27504e264ab0d0ff045fa8dab7717d600a34713",
+ "timestamp": "2026-12-01T11:00:53+0000"
+}
