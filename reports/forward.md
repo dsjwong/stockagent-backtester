@@ -18,25 +18,25 @@ Nothing is tuned: model id, prompt format, weekly cadence, seed and costs are pi
 before the next US open; `git log --format='%H %cI' -- forward/decisions.jsonl` gives the commit timestamps.
 The model's training cutoff is the vendor's to state; this repo does not assume one.
 
-Start: **2026-11-05**; model `gemini-3.5-flash-lite` (provider gemini), cadence weekly, T=0.0, seed 0, costs 10+5 bps/side, rf=0. Hash chain verified over 10 records.
+Start: **2026-11-05**; model `gemini-3.5-flash-lite` (provider gemini), cadence weekly, T=0.0, seed 0, costs 10+5 bps/side, rf=0. Hash chain verified over 12 records.
 
-Bars: 2026-11-05 .. 2026-12-04 (21); decisions: 5 anon / 5 real; model id actually served: gemini-3.5-flash-lite.
+Bars: 2026-11-05 .. 2026-12-07 (22); decisions: 6 anon / 6 real; model id actually served: gemini-3.5-flash-lite.
 
 ## Equity since start
 
 | strategy (rf=0) | CAGR | TotalRet | Vol | Sharpe | Sortino | MaxDD | DD_days | Calmar | Turnover | Exposure | WinRate | Trades | Costs | Costs_bps |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| LLM anon | 23.7% | 1.7% | 13.7% | 1.62 | 2.43 | -2.8% | 13 | 8.57 | 8.43 | 95.0% | 80.0% | 21 | 2,118 | 21 |
-| LLM real | -8.4% | -0.7% | 14.1% | -0.55 | -0.73 | -4.5% | 14 | -1.86 | 9.42 | 84.9% | 61.1% | 37 | 2,381 | 24 |
-| EW-15 (monthly rebal) | -34.8% | -3.3% | 16.8% | -2.46 | -3.21 | -7.2% | 14 | -4.82 | 6.28 | 95.0% | 80.0% | 29 | 1,570 | 16 |
-| SPY | -12.6% | -1.1% | 27.7% | -0.36 | -0.56 | -9.2% | 16 | -1.37 | 5.99 | 95.2% |  | 1 | 1,497 | 15 |
+| LLM anon | 27.6% | 2.1% | 13.4% | 1.89 | 2.84 | -2.8% | 14 | 10.00 | 8.05 | 95.3% | 80.0% | 21 | 2,118 | 21 |
+| LLM real | -5.3% | -0.5% | 13.8% | -0.33 | -0.44 | -4.5% | 15 | -1.19 | 8.99 | 84.9% | 61.1% | 37 | 2,381 | 24 |
+| EW-15 (monthly rebal) | -35.3% | -3.6% | 16.4% | -2.58 | -3.36 | -7.2% | 15 | -4.90 | 6.00 | 95.2% | 80.0% | 29 | 1,570 | 16 |
+| SPY | -21.6% | -2.0% | 27.2% | -0.76 | -1.18 | -9.2% | 17 | -2.35 | 5.72 | 95.4% |  | 1 | 1,497 | 15 |
 
 ![forward equity](fig/forward.png)
 
 ## Anon vs real gap
 
-Mean daily return difference (real - anon), annualised: **-29.9%** over 20 days.
-95% CI withheld until n >= 60 trading days (n = 20); any reading now is noise.
+Mean daily return difference (real - anon), annualised: **-29.8%** over 21 days.
+95% CI withheld until n >= 60 trading days (n = 21); any reading now is noise.
 
 For scale, the historical 2022 gap was +10.3 pp over one year (real +11.9% vs anon +1.6%), same models/prompt.
 
@@ -49,4 +49,5 @@ For scale, the historical 2022 gap was +10.3 pp over one year (real +11.9% vs an
 | 2026-11-16 | 1.00 | 5 | 0.95 | 10 | 2026-11-17T04:40:28+00:00 |
 | 2026-11-23 | 1.00 | 4 | 0.85 | 9 | 2026-11-24T06:11:18+00:00 |
 | 2026-11-30 | 1.00 | 4 | 0.85 | 9 | 2026-12-01T11:00:58+00:00 |
+| 2026-12-07 | 1.00 | 4 | 0.86 | 8 | 2026-12-08T07:47:19+00:00 |
 
