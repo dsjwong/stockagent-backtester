@@ -20,23 +20,23 @@ The model's training cutoff is the vendor's to state; this repo does not assume 
 
 Start: **2026-11-05**; model `gemini-3.5-flash-lite` (provider gemini), cadence weekly, T=0.0, seed 0, costs 10+5 bps/side, rf=0. Hash chain verified over 12 records.
 
-Bars: 2026-11-05 .. 2026-12-10 (25); decisions: 6 anon / 6 real; model id actually served: gemini-3.5-flash-lite.
+Bars: 2026-11-05 .. 2026-12-11 (26); decisions: 6 anon / 6 real; model id actually served: gemini-3.5-flash-lite.
 
 ## Equity since start
 
 | strategy (rf=0) | CAGR | TotalRet | Vol | Sharpe | Sortino | MaxDD | DD_days | Calmar | Turnover | Exposure | WinRate | Trades | Costs | Costs_bps |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| LLM anon | 5.3% | 0.5% | 14.0% | 0.44 | 0.61 | -3.3% | 17 | 1.64 | 7.15 | 95.8% | 87.5% | 25 | 2,139 | 21 |
-| LLM real | -18.0% | -1.9% | 14.0% | -1.35 | -1.71 | -5.2% | 18 | -3.48 | 8.46 | 85.1% | 57.1% | 46 | 2,544 | 25 |
-| EW-15 (monthly rebal) | -48.3% | -6.1% | 17.3% | -3.73 | -4.46 | -8.2% | 18 | -5.90 | 5.28 | 95.7% | 80.0% | 29 | 1,570 | 16 |
-| SPY | -37.7% | -4.4% | 27.1% | -1.61 | -2.30 | -9.2% | 20 | -4.09 | 5.03 | 95.9% |  | 1 | 1,497 | 15 |
+| LLM anon | -1.6% | -0.2% | 13.9% | -0.05 | -0.07 | -3.9% | 18 | -0.41 | 6.88 | 96.0% | 87.5% | 25 | 2,139 | 21 |
+| LLM real | -24.0% | -2.7% | 13.9% | -1.91 | -2.39 | -6.0% | 19 | -4.04 | 8.14 | 85.1% | 57.1% | 46 | 2,544 | 25 |
+| EW-15 (monthly rebal) | -51.9% | -7.0% | 17.1% | -4.20 | -4.94 | -9.1% | 19 | -5.72 | 5.08 | 95.8% | 80.0% | 29 | 1,570 | 16 |
+| SPY | -34.8% | -4.2% | 26.6% | -1.48 | -2.12 | -9.2% | 21 | -3.78 | 4.84 | 96.1% |  | 1 | 1,497 | 15 |
 
 ![forward equity](fig/forward.png)
 
 ## Anon vs real gap
 
-Mean daily return difference (real - anon), annualised: **-25.0%** over 24 days.
-95% CI withheld until n >= 60 trading days (n = 24); any reading now is noise.
+Mean daily return difference (real - anon), annualised: **-25.9%** over 25 days.
+95% CI withheld until n >= 60 trading days (n = 25); any reading now is noise.
 
 For scale, the historical 2022 gap was +10.3 pp over one year (real +11.9% vs anon +1.6%), same models/prompt.
 
