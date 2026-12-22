@@ -1,0 +1,33 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "temperature": 0.0,
+ "seed": 0,
+ "prompt": "You are a portfolio manager deciding target weights for a long-only stock portfolio.\nRules: weights are fractions of total equity, each in [0, 1], the sum must be <= 1; whatever is not allocated stays in cash. No shorting, no leverage. Orders fill at the next open and cost about 0.15% per side, so do not churn without reason. Decide from the data below only.\nToday: Day 2254\nTickers: Stock 01, Stock 02, Stock 03, Stock 04, Stock 05, Stock 06, Stock 07, Stock 08, Stock 09, Stock 10, Stock 11, Stock 12, Stock 13, Stock 14, Stock 15\n\nRecent closes (last 10 bars daily, then every 5 bars, oldest first). Prices rebased to 100 at Day 2195; identities are hidden on purpose.\nday | Stock 01 | Stock 02 | Stock 03 | Stock 04 | Stock 05 | Stock 06 | Stock 07 | Stock 08 | Stock 09 | Stock 10 | Stock 11 | Stock 12 | Stock 13 | Stock 14 | Stock 15\nDay 2195 | 100.00 | 100.00 | 100.00 | 100.00 | 100.00 | 100.00 | 100.00 | 100.00 | 100.00 | 100.00 | 100.00 | 100.00 | 100.00 | 100.00 | 100.00\nDay 2200 | 104.39 | 100.20 | 102.13 | 95.44 | 98.37 | 101.09 | 100.91 | 98.75 | 96.63 | 97.93 | 97.35 | 93.01 | 99.23 | 100.05 | 103.13\nDay 2205 | 98.89 | 100.18 | 105.44 | 98.89 | 100.76 | 102.91 | 105.93 | 99.82 | 104.00 | 102.80 | 98.40 | 96.98 | 102.99 | 104.18 | 106.27\nDay 2210 | 94.86 | 107.69 | 106.62 | 102.51 | 101.34 | 100.42 | 109.70 | 99.59 | 109.17 | 105.81 | 90.84 | 93.32 | 107.16 | 108.72 | 104.77\nDay 2215 | 94.38 | 108.70 | 101.19 | 103.73 | 101.63 | 92.43 | 113.55 | 99.74 | 110.63 | 108.02 | 91.08 | 97.92 | 106.33 | 112.42 | 104.59\nDay 2220 | 88.29 | 105.98 | 99.79 | 106.79 | 99.98 | 81.40 | 110.55 | 101.69 | 117.44 | 110.48 | 89.36 | 99.49 | 109.92 | 110.37 | 99.59\nDay 2225 | 78.07 | 105.24 | 108.44 | 101.78 | 103.63 | 84.07 | 101.36 | 102.14 | 115.57 | 113.69 | 91.13 | 103.74 | 110.15 | 102.14 | 107.06\nDay 2230 | 68.23 | 109.05 | 104.71 | 100.49 | 104.25 | 82.78 | 102.68 | 100.98 | 118.10 | 116.87 | 90.28 | 103.90 | 114.11 | 105.22 | 101.72\nDay 2235 | 72.12 | 88.95 | 103.75 | 95.40 | 103.16 | 82.30 | 96.54 | 94.55 | 119.18 | 114.56 | 86.79 | 99.30 | 109.98 | 99.90 | 96.72\nDay 2240 | 68.46 | 92.79 | 106.63 | 98.43 | 103.78 | 87.52 | 99.75 | 96.77 | 117.12 | 116.19 | 87.80 | 97.74 | 107.80 | 103.51 | 93.37\nDay 2245 | 56.74 | 95.70 | 105.40 | 100.03 | 104.62 | 83.02 | 100.14 | 93.02 | 116.17 | 119.61 | 83.90 | 98.49 | 111.32 | 102.95 | 93.65\nDay 2246 | 58.04 | 95.20 | 104.63 | 98.78 | 104.10 | 82.43 | 100.49 | 93.36 | 116.09 | 119.24 | 83.72 | 98.03 | 110.21 | 102.91 | 89.92\nDay 2247 | 54.87 | 91.58 | 101.52 | 97.67 | 100.90 | 79.35 | 99.07 | 90.52 | 114.61 | 117.35 | 81.70 | 94.57 | 109.18 | 101.80 | 86.72\nDay 2248 | 55.72 | 90.43 | 102.54 | 96.87 | 100.07 | 78.44 | 93.86 | 90.44 | 114.20 | 116.89 | 81.72 | 95.05 | 108.03 | 96.17 | 86.39\nDay 2249 | 54.02 | 89.94 | 102.90 | 97.35 | 98.31 | 77.78 | 93.05 | 87.81 | 112.76 | 116.66 | 79.79 | 95.44 | 107.17 | 95.40 | 84.09\nDay 2250 | 52.09 | 89.39 | 101.92 | 92.58 | 96.83 | 76.61 | 90.22 | 86.71 | 110.70 | 116.07 | 79.70 | 94.01 | 107.05 | 92.76 | 82.93\nDay 2251 | 53.87 | 89.69 | 101.68 | 88.79 | 96.50 | 77.61 | 90.39 | 87.19 | 109.84 | 116.70 | 80.73 | 93.22 | 106.84 | 93.43 | 82.93\nDay 2252 | 60.20 | 92.41 | 105.40 | 90.56 | 97.14 | 81.67 | 92.38 | 89.84 | 110.48 | 116.11 | 83.13 | 93.00 | 106.43 | 95.33 | 86.25\nDay 2253 | 61.71 | 91.91 | 107.41 | 89.80 | 99.81 | 82.42 | 94.95 | 90.84 | 112.00 | 117.72 | 83.94 | 93.44 | 107.11 | 97.19 | 88.79\nDay 2254 | 61.80 | 92.30 | 109.53 | 90.91 | 101.07 | 84.66 | 95.93 | 91.34 | 111.89 | 116.89 | 84.55 | 93.56 | 106.42 | 98.99 | 90.09\n\nTrailing returns:\nticker | 1w | 1m | 3m | 6m\nStock 01 | +14.4% | -3.1% | -38.2% | -29.3%\nStock 02 | +2.6% | +5.5% | -6.5% | -14.8%\nStock 03 | +6.5% | +4.8% | +5.7% | +15.2%\nStock 04 | -6.6% | -5.2% | -6.5% | +7.5%\nStock 05 | +2.8% | -2.1% | +0.7% | +16.3%\nStock 06 | +8.8% | +6.4% | -17.4% | -16.2%\nStock 07 | +3.1% | -1.9% | -1.8% | +11.6%\nStock 08 | +4.0% | -4.5% | -9.6% | -8.0%\nStock 09 | -0.8% | -3.5% | +10.5% | +1.9%\nStock 10 | +0.2% | +3.1% | +17.5% | +15.6%\nStock 11 | +6.0% | -3.4% | -16.5% | -19.0%\nStock 12 | -2.0% | -4.8% | -5.5% | +6.4%\nStock 13 | -0.7% | -3.4% | +4.7% | +15.5%\nStock 14 | +3.8% | -1.1% | +0.9% | +16.1%\nStock 15 | +7.1% | -7.9% | -7.9% | +22.7%\n\nPortfolio:\nCurrent weights: Stock 05 25.0%, Stock 09 24.8%, Stock 10 25.3%, Stock 13 24.9%\nCash: 0.0% of equity\nEquity vs start: -0.8%\n\nRespond with ONLY a JSON object, no prose before or after, exactly of the form\n{\"weights\": {\"<ticker>\": <fraction>, ...}, \"rationale\": \"<= 40 words\"}\nusing only these tickers (Stock 01, Stock 02, Stock 03, Stock 04, Stock 05, Stock 06, Stock 07, Stock 08, Stock 09, Stock 10, Stock 11, Stock 12, Stock 13, Stock 14, Stock 15). Omitted tickers get weight 0. Example shape: {\"weights\": {\"Stock 01\": 0.0, \"Stock 02\": 0.0}, \"rationale\": \"...\"}",
+ "response": {
+  "text": "{\"weights\": {\"Stock 01\": 0.0, \"Stock 02\": 0.0, \"Stock 03\": 0.25, \"Stock 04\": 0.0, \"Stock 05\": 0.25, \"Stock 10\": 0.25, \"Stock 13\": 0.25}, \"rationale\": \"Maintain steady allocation in stable performers Stock 05, Stock 10, and Stock 13, while rotating into Stock 03 for strong multi-horizon momentum.\"}",
+  "usage": {
+   "prompt_tokens": 3391,
+   "completion_tokens": 126,
+   "thought_tokens": 0,
+   "finish_reason": "STOP"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 0.9426187339999998,
+  "provider": "gemini",
+  "cached": false
+ },
+ "usage": {
+  "prompt_tokens": 3391,
+  "completion_tokens": 126,
+  "thought_tokens": 0,
+  "finish_reason": "STOP"
+ },
+ "forward": {
+  "date": "2026-12-21",
+  "mode": "anon",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "key": "cc44862e3463c9a7f9178c9280d967205d62f3ace27c79710602fdb81aa0c3a1",
+ "timestamp": "2026-12-22T03:24:12+0000"
+}
