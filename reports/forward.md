@@ -20,23 +20,23 @@ The model's training cutoff is the vendor's to state; this repo does not assume 
 
 Start: **2026-11-05**; model `gemini-3.5-flash-lite` (provider gemini), cadence weekly, T=0.0, seed 0, costs 10+5 bps/side, rf=0. Hash chain verified over 16 records.
 
-Bars: 2026-11-05 .. 2026-12-28 (36); decisions: 8 anon / 8 real; model id actually served: gemini-3.5-flash-lite.
+Bars: 2026-11-05 .. 2026-12-29 (37); decisions: 8 anon / 8 real; model id actually served: gemini-3.5-flash-lite.
 
 ## Equity since start
 
 | strategy (rf=0) | CAGR | TotalRet | Vol | Sharpe | Sortino | MaxDD | DD_days | Calmar | Turnover | Exposure | WinRate | Trades | Costs | Costs_bps |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| LLM anon | 6.0% | 0.8% | 13.3% | 0.50 | 0.71 | -6.0% | 28 | 1.00 | 6.76 | 97.0% | 83.3% | 30 | 2,902 | 29 |
-| LLM real | -7.9% | -1.1% | 12.9% | -0.57 | -0.74 | -7.6% | 29 | -1.04 | 6.16 | 84.9% | 55.6% | 54 | 2,664 | 27 |
-| EW-15 (monthly rebal) | -23.2% | -3.6% | 17.9% | -1.38 | -1.86 | -11.6% | 29 | -2.01 | 3.67 | 96.7% | 80.0% | 29 | 1,570 | 16 |
-| SPY | 2.6% | 0.4% | 25.2% | 0.22 | 0.35 | -9.4% | 31 | 0.28 | 3.49 | 97.2% |  | 1 | 1,497 | 15 |
+| LLM anon | 5.2% | 0.7% | 13.1% | 0.45 | 0.64 | -6.0% | 29 | 0.88 | 6.62 | 97.0% | 83.3% | 34 | 2,921 | 29 |
+| LLM real | -7.1% | -1.0% | 12.7% | -0.51 | -0.67 | -7.6% | 30 | -0.94 | 6.17 | 84.8% | 52.9% | 62 | 2,742 | 27 |
+| EW-15 (monthly rebal) | -23.3% | -3.7% | 17.7% | -1.42 | -1.90 | -11.6% | 30 | -2.02 | 3.57 | 96.8% | 80.0% | 29 | 1,570 | 16 |
+| SPY | 0.3% | 0.0% | 24.9% | 0.13 | 0.21 | -9.4% | 32 | 0.04 | 3.40 | 97.2% |  | 1 | 1,497 | 15 |
 
 ![forward equity](fig/forward.png)
 
 ## Anon vs real gap
 
-Mean daily return difference (real - anon), annualised: **-14.0%** over 35 days.
-95% CI withheld until n >= 60 trading days (n = 35); any reading now is noise.
+Mean daily return difference (real - anon), annualised: **-12.5%** over 36 days.
+95% CI withheld until n >= 60 trading days (n = 36); any reading now is noise.
 
 For scale, the historical 2022 gap was +10.3 pp over one year (real +11.9% vs anon +1.6%), same models/prompt.
 
